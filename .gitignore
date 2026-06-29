@@ -1,0 +1,20 @@
+# deps
+node_modules/
+
+# build
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# env / secrets
+.env
+.env.local
+.env*.local
+
+# saída diária do motor (PNGs + legenda)
+output/
+
+# OS
+.DS_Store

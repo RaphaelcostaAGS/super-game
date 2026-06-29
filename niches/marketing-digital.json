@@ -1,0 +1,57 @@
+{
+  "id": "marketing-digital",
+  "name": "Marketing Digital",
+  "language": "pt-BR",
+  "brand": {
+    "handle": "@agenciashoot",
+    "name": "Agência Shoot"
+  },
+
+  "feeds": [
+    { "name": "Rock Content (blog)", "url": "https://rockcontent.com/br/blog/feed/", "weight": 1 },
+    { "name": "E-Commerce Brasil", "url": "https://www.ecommercebrasil.com.br/feed", "weight": 1 },
+    { "name": "Tecnoblog", "url": "https://tecnoblog.net/feed/", "weight": 1 },
+    { "name": "Olhar Digital", "url": "https://olhardigital.com.br/feed/", "weight": 1 },
+    { "name": "Canaltech", "url": "https://canaltech.com.br/rss/", "weight": 1 }
+  ],
+
+  "palette": {
+    "bg": "#0A0A0F",
+    "bgGradientTo": "#15131F",
+    "surface": "#16151D",
+    "text": "#FFFFFF",
+    "textMuted": "#9A9AAC",
+    "accent": "#2DE2C5",
+    "accent2": "#7C5CFF",
+    "stroke": "rgba(255,255,255,0.08)"
+  },
+
+  "font": {
+    "family": "Sora",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap",
+    "weights": { "body": 400, "strong": 600, "title": 800 }
+  },
+
+  "voice": {
+    "description": "Tom da @agenciashoot: direto, confiante e didático, como quem explica pra um amigo dono de negócio. Frases curtas e de impacto. Zero jargão vazio. Traz a informação quente de marketing/IA e mostra a aplicação prática pra quem vende. Usa 2ª pessoa ('você', 'cola aqui'). Energia alta sem ser apelão. Pode usar no máximo 1-2 emojis com intenção, nunca chuva de emoji.",
+    "examples": [
+      "Para de achar que IA é hype. Enquanto você adia, seu concorrente já tá rodando campanha no automático e dormindo tranquilo. Bora atualizar?",
+      "O algoritmo mudou de novo — e dessa vez mexe direto no seu alcance orgânico. Te explico em 30s o que fazer ainda essa semana.",
+      "Carrossel não é enfeite, é máquina de salvar conteúdo. Se o seu não tá guardando, o problema não é o app, é o gancho. Cola que eu mostro."
+    ]
+  },
+
+  "carousel": {
+    "cardCount": 8,
+    "arc": [
+      { "n": 1, "label": "ARRASTA",        "intent": "Gancho forte + convite 'arrasta que eu te explico'." },
+      { "n": 2, "label": "O QUE ROLOU",    "intent": "O que aconteceu, em 1-2 frases claras." },
+      { "n": 3, "label": "O DADO",         "intent": "Um número grande de destaque que prova a relevância." },
+      { "n": 4, "label": "O QUE MUDOU",    "intent": "A virada: o que muda na prática a partir disso." },
+      { "n": 5, "label": "COMO FUNCIONA",  "intent": "O mecanismo, explicado de forma simples." },
+      { "n": 6, "label": "POR QUE IMPORTA","intent": "O impacto direto pra quem lê (dono de negócio / social media)." },
+      { "n": 7, "label": "O INSIGHT",      "intent": "A sacada não-óbvia, o ângulo de quem entende." },
+      { "n": 8, "label": "BORA?",          "intent": "CTA: seguir @agenciashoot + salvar o post." }
+    ]
+  }
+}
