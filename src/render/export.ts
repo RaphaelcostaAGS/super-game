@@ -29,8 +29,11 @@ function resolveChromiumPath(): string | undefined {
 
 const CARD_W = 1080;
 const CARD_H = 1350;
-/** Renderiza em 2x e o viewport cuida da nitidez (PNG sai 1080x1350 reais). */
-const SCALE = 2;
+/**
+ * Escala do PNG. Default 1 = exatamente 1080x1350 (nativo do Instagram, conforme
+ * a spec). Defina PNG_SCALE=2 para 2160x2700 (alta resolução, mesma proporção 4:5).
+ */
+const SCALE = Number(process.env.PNG_SCALE) || 1;
 
 export interface ExportResult {
   outDir: string;
